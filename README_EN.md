@@ -1,0 +1,35 @@
+# EngineAI Robot Description Files
+EN | [CN](README.md)
+
+This repository contains EngineAI robot model description files, including URDF files, MuJoCo XML files, meshes, and other resources. Each robot model has its own directory.
+
+## Directory Structure
+
+Each robot directory typically contains the following:
+
+- `urdf/`: Robot description files in URDF format.
+- `xml/`: MuJoCo XML description files and related component files.
+- `meshes/`: Model geometry resources.
+- `texture/`: Texture resources, if required by the version.
+- `usd/`: Description files for Isaac Lab, if required by the version.
+
+## Robot Models
+
+### PM01 Edu
+
+| Version | Directory | URDF | XML | USD | Camera Link | Description |
+| --- | --- | --- | --- | --- | --- | --- |
+| v2 | [pm01_edu](pm01_edu) | ✓ | ✗ | ✗ | ✓ | PM01 Edu robot description package. |
+
+### T800
+
+| Version | Directory | URDF | XML | USD | Camera Link | Description |
+| --- | --- | --- | --- | --- | --- | --- |
+| v1.1 | [t800](t800) | ✓ | ✗ | ✗ | ✓ | Description files for the T800 robot series. |
+
+### T800 Pro
+
+| Version | Directory | URDF | XML | USD | Camera Link | Description |
+| --- | --- | --- | --- | --- | --- | --- |
+| v1.1 | [t800pro_25dof](t800pro/t800pro_25dof) | ✓ | ✗ | ✓ | ✗ | 25-DOF model with the finger and wrist joints set to fixed, aligning the T800 Pro joint configuration with that of the T800. |
+| v1.2 | [t800pro_43dof](t800pro/t800pro_43dof) | ✓ | ✗ | ✗ | ✓ | 43-DOF model that includes finger and wrist joints. |

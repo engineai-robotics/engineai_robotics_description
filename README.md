@@ -1,4 +1,5 @@
 # EngineAI 机器人描述文件
+[EN](README_EN.md)|CN
 
 本仓库用于管理 EngineAI 机器人模型描述文件，主要包含 URDF、MuJoCo XML、mesh 等资源。各机器人按型号建立独立目录。
 
@@ -27,7 +28,7 @@
 
 ### T800 Pro
 
-| 版本 | 目录 | URDF | XML | USD |ameralink| 说明 |
+| 版本 | 目录 | URDF | XML | USD |cameralink| 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
 | v1.1 | [t800pro_25dof](t800pro/t800pro_25dof) | ✓ | ✗ | ✓ | ✗ | 25自由度模型，将手指和手腕关节设置为 fixed，使 T800 Pro 与 T800 关节对应。 |
 | v1.2 | [t800pro_43dof](t800pro/t800pro_43dof) | ✓ | ✗ | ✗ | ✓ | 43自由度模型，包含手指和手腕关节 |
