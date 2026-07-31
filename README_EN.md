@@ -3,6 +3,8 @@ EN | [CN](README.md)
 
 This repository contains EngineAI robot model description files, including URDF files, MuJoCo XML files, meshes, and other resources. Each robot model has its own directory.
 
+> The `pm01_edu`, `t800`, and `t800pro` models in this repository have not yet been synchronized with [engineai_rl_lab](https://github.com/engineai-robotics/engineai_rl_lab) or [engineai_robotics_native_sdk](https://github.com/engineai-robotics/engineai_robotics_native_sdk).
+
 ## Directory Structure
 
 Each robot directory typically contains the following:
@@ -19,7 +21,7 @@ Each robot directory typically contains the following:
 
 | Version | Directory | URDF | XML | USD | Camera Link | Description |
 | --- | --- | --- | --- | --- | --- | --- |
-| v2 | [pm01_edu](pm01_edu) | ✓ | ✗ | ✗ | ✓ | PM01 Edu robot description package. |
+| v2 | [pm01_edu](pm01_edu) | ✓ | ✗ | ✗ | ✓ | PM01 Edu robot description files. |
 
 ### T800
 

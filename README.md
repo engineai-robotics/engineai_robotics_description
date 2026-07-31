@@ -3,6 +3,7 @@
 
 本仓库用于管理 EngineAI 机器人模型描述文件，主要包含 URDF、MuJoCo XML、mesh 等资源。各机器人按型号建立独立目录。
 
+> 该模型仓库下的pm01_edu、t800、t800pro暂未同步更新到[engineai_rl_lab](https://github.com/engineai-robotics/engineai_rl_lab)、[engineai_robotics_native_sdk](https://github.com/engineai-robotics/engineai_robotics_native_sdk)
 ## 目录说明
 
 每个机器人目录通常包含以下内容：
@@ -18,7 +19,7 @@
 
 | 版本 | 目录 | URDF | XML | USD |cameralink| 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| v2 | [pm01_edu](pm01_edu) | ✓ | ✗ | ✗ | ✓ | PM01 Edu 机器人描述文件，包 |
+| v2 | [pm01_edu](pm01_edu) | ✓ | ✗ | ✗ | ✓ | PM01 Edu 机器人描述文件 |
 
 ### T800
 
