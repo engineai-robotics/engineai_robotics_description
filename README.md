@@ -15,21 +15,22 @@
 - `usd/`：isaaclab使用的描述文件，如该版本需要。
 
 ## 机器人列表
-### PM01 Edu
+### PM01
 
-| 版本 | 目录 | URDF | XML | USD |cameralink| 说明 |
+| 版本 | 目录 | URDF | XML | USD |camera_link/lidar_link| 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
 | v2 | [pm01_edu](pm01_edu) | ✓ | ✗ | ✗ | ✓ | PM01 Edu 机器人描述文件 |
+| v1 | [pm01_lidar](pm01_lidar) | ✓ | ✗ | ✗ | ✓ | PM01导航版机器人描述文件 |
 
 ### T800
 
-| 版本 | 目录 | URDF | XML | USD |cameralink| 说明 |
+| 版本 | 目录 | URDF | XML | USD |camera_link/lidar_link| 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
 | v1.1 | [t800](t800) | ✓ | ✗ | ✗ | ✓ | T800 系列机器人描述文件。 |
 
 ### T800 Pro
 
-| 版本 | 目录 | URDF | XML | USD |cameralink| 说明 |
+| 版本 | 目录 | URDF | XML | USD |camera_link/lidar_link| 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
 | v1.1 | [t800pro_25dof](t800pro/t800pro_25dof) | ✓ | ✗ | ✓ | ✗ | 25自由度模型，将手指和手腕关节设置为 fixed，使 T800 Pro 与 T800 关节对应。 |
 | v1.2 | [t800pro_43dof](t800pro/t800pro_43dof) | ✓ | ✗ | ✗ | ✓ | 43自由度模型，包含手指和手腕关节 |

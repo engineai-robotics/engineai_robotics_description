@@ -17,21 +17,22 @@ Each robot directory typically contains the following:
 
 ## Robot Models
 
-### PM01 Edu
+### PM01
 
-| Version | Directory | URDF | XML | USD | Camera Link | Description |
+| Version | Directory | URDF | XML | USD | camera_link/lidar_link | Description |
 | --- | --- | --- | --- | --- | --- | --- |
 | v2 | [pm01_edu](pm01_edu) | ✓ | ✗ | ✗ | ✓ | PM01 Edu robot description files. |
+| v1 | [pm01_lidar](pm01_lidar) | ✓ | ✗ | ✗ | ✓ | PM01 navigation model description files. |
 
 ### T800
 
-| Version | Directory | URDF | XML | USD | Camera Link | Description |
+| Version | Directory | URDF | XML | USD | camera_link/lidar_link | Description |
 | --- | --- | --- | --- | --- | --- | --- |
 | v1.1 | [t800](t800) | ✓ | ✗ | ✗ | ✓ | Description files for the T800 robot series. |
 
 ### T800 Pro
 
-| Version | Directory | URDF | XML | USD | Camera Link | Description |
+| Version | Directory | URDF | XML | USD | camera_link/lidar_link | Description |
 | --- | --- | --- | --- | --- | --- | --- |
 | v1.1 | [t800pro_25dof](t800pro/t800pro_25dof) | ✓ | ✗ | ✓ | ✗ | 25-DOF model with the finger and wrist joints set to fixed, aligning the T800 Pro joint configuration with that of the T800. |
 | v1.2 | [t800pro_43dof](t800pro/t800pro_43dof) | ✓ | ✗ | ✗ | ✓ | 43-DOF model that includes finger and wrist joints. |
