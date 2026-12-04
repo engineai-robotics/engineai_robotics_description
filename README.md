@@ -28,6 +28,11 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | v1.1 | [t800](t800) | ✓ | ✗ | ✗ | ✓ | T800 系列机器人描述文件。 |
 
+### T800_Parallel
+| 版本 | 目录 | URDF | XML | USD |camera_link/lidar_link| 说明 |
+| --- | --- | --- | --- | --- | --- | --- |
+| v1.0 | [t800_parallel](t800_parallel) | ✗ | ✓ | ✗ | ✗ | T800并联脚踝机器人描述文件。 |
+
 ### T800 Pro
 
 | 版本 | 目录 | URDF | XML | USD |camera_link/lidar_link| 说明 |
