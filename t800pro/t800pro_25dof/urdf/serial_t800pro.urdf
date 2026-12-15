@@ -5,7 +5,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_BASE.dae" />
+          <mesh filename="../meshes/LINK_BASE.dae" />
         </geometry>
       </visual>
       <collision>
@@ -25,7 +25,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_HIP_PITCH_L.dae" />
+          <mesh filename="../meshes/LINK_HIP_PITCH_L.dae" />
         </geometry>
       </visual>
       <collision>
@@ -45,7 +45,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_HIP_ROLL_L.dae" />
+          <mesh filename="../meshes/LINK_HIP_ROLL_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -59,7 +59,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_HIP_YAW_L.dae" />
+          <mesh filename="../meshes/LINK_HIP_YAW_L.dae" />
         </geometry>
       </visual>
       <collision>
@@ -79,7 +79,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_KNEE_PITCH_L.dae" />
+          <mesh filename="../meshes/LINK_KNEE_PITCH_L.dae" />
         </geometry>
       </visual>
       <collision>
@@ -105,7 +105,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ANKLE_PITCH_L.dae" />
+          <mesh filename="../meshes/LINK_ANKLE_PITCH_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -119,13 +119,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ANKLE_ROLL_L.dae" />
+          <mesh filename="../meshes/LINK_ANKLE_ROLL_L.dae" />
         </geometry>
       </visual>
       <collision name="LINK_ANKLE_ROLL_L_geom_1">
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ANKLE_ROLL_L.dae" />
+          <mesh filename="../meshes/LINK_ANKLE_ROLL_L.dae" />
         </geometry>
       </collision>
       <inertial>
@@ -147,7 +147,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_HIP_PITCH_R.dae" />
+          <mesh filename="../meshes/LINK_HIP_PITCH_R.dae" />
         </geometry>
       </visual>
       <collision>
@@ -167,7 +167,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_HIP_ROLL_R.dae" />
+          <mesh filename="../meshes/LINK_HIP_ROLL_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -181,7 +181,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_HIP_YAW_R.dae" />
+          <mesh filename="../meshes/LINK_HIP_YAW_R.dae" />
         </geometry>
       </visual>
       <collision>
@@ -201,7 +201,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_KNEE_PITCH_R.dae" />
+          <mesh filename="../meshes/LINK_KNEE_PITCH_R.dae" />
         </geometry>
       </visual>
       <collision>
@@ -227,7 +227,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ANKLE_PITCH_R.dae" />
+          <mesh filename="../meshes/LINK_ANKLE_PITCH_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -241,13 +241,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ANKLE_ROLL_R.dae" />
+          <mesh filename="../meshes/LINK_ANKLE_ROLL_R.dae" />
         </geometry>
       </visual>
       <collision name="LINK_ANKLE_ROLL_R_geom_1">
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ANKLE_ROLL_R.dae" />
+          <mesh filename="../meshes/LINK_ANKLE_ROLL_R.dae" />
         </geometry>
       </collision>
       <inertial>
@@ -269,7 +269,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_TORSO_YAW.dae" />
+          <mesh filename="../meshes/LINK_TORSO_YAW.dae" />
         </geometry>
       </visual>
       <collision>
@@ -295,7 +295,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_SHOULDER_PITCH_L.dae" />
+          <mesh filename="../meshes/LINK_SHOULDER_PITCH_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -309,7 +309,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_SHOULDER_ROLL_L.dae" />
+          <mesh filename="../meshes/LINK_SHOULDER_ROLL_L.dae" />
         </geometry>
       </visual>
       <collision>
@@ -329,7 +329,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_SHOULDER_YAW_L.dae" />
+          <mesh filename="../meshes/LINK_SHOULDER_YAW_L.dae" />
         </geometry>
       </visual>
       <collision>
@@ -349,7 +349,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ELBOW_PITCH_L.dae" />
+          <mesh filename="../meshes/LINK_ELBOW_PITCH_L.dae" />
         </geometry>
       </visual>
       <collision>
@@ -369,7 +369,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ELBOW_YAW_L.dae" />
+          <mesh filename="../meshes/LINK_ELBOW_YAW_L.dae" />
         </geometry>
       </visual>
       <collision>
@@ -389,7 +389,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_WRIST_PITCH_L.dae" />
+          <mesh filename="../meshes/LINK_WRIST_PITCH_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -403,7 +403,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_WRIST_ROLL_L.dae" />
+          <mesh filename="../meshes/LINK_WRIST_ROLL_L.dae" />
         </geometry>
       </visual>
       <collision>
@@ -423,7 +423,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_THUMB_BASE_L.dae" />
+          <mesh filename="../meshes/LINK_THUMB_BASE_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -437,7 +437,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_THUMB_MID_L.dae" />
+          <mesh filename="../meshes/LINK_THUMB_MID_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -451,7 +451,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_THUMB_TIP_L.dae" />
+          <mesh filename="../meshes/LINK_THUMB_TIP_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -465,7 +465,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_INDEX_BASE_L.dae" />
+          <mesh filename="../meshes/LINK_INDEX_BASE_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -479,7 +479,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_INDEX_TIP_L.dae" />
+          <mesh filename="../meshes/LINK_INDEX_TIP_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -493,7 +493,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_MIDDLE_BASE_L.dae" />
+          <mesh filename="../meshes/LINK_MIDDLE_BASE_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -507,7 +507,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_MIDDLE_TIP_L.dae" />
+          <mesh filename="../meshes/LINK_MIDDLE_TIP_L.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -521,7 +521,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_SHOULDER_PITCH_R.dae" />
+          <mesh filename="../meshes/LINK_SHOULDER_PITCH_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -535,7 +535,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_SHOULDER_ROLL_R.dae" />
+          <mesh filename="../meshes/LINK_SHOULDER_ROLL_R.dae" />
         </geometry>
       </visual>
       <collision name="LINK_SHOULDER_ROLL_R_geom_1">
@@ -555,7 +555,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_SHOULDER_YAW_R.dae" />
+          <mesh filename="../meshes/LINK_SHOULDER_YAW_R.dae" />
         </geometry>
       </visual>
       <collision name="LINK_SHOULDER_YAW_R_geom_1">
@@ -575,7 +575,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ELBOW_PITCH_R.dae" />
+          <mesh filename="../meshes/LINK_ELBOW_PITCH_R.dae" />
         </geometry>
       </visual>
       <collision name="LINK_ELBOW_PITCH_R_geom_1">
@@ -595,7 +595,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_ELBOW_YAW_R.dae" />
+          <mesh filename="../meshes/LINK_ELBOW_YAW_R.dae" />
         </geometry>
       </visual>
       <collision name="LINK_ELBOW_YAW_R_geom_1">
@@ -615,7 +615,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_WRIST_PITCH_R.dae" />
+          <mesh filename="../meshes/LINK_WRIST_PITCH_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -629,7 +629,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_WRIST_ROLL_R.dae" />
+          <mesh filename="../meshes/LINK_WRIST_ROLL_R.dae" />
         </geometry>
       </visual>
       <collision name="LINK_WRIST_ROLL_R_geom_1">
@@ -649,7 +649,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_THUMB_BASE_R.dae" />
+          <mesh filename="../meshes/LINK_THUMB_BASE_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -663,7 +663,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_THUMB_MID_R.dae" />
+          <mesh filename="../meshes/LINK_THUMB_MID_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -677,7 +677,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_THUMB_TIP_R.dae" />
+          <mesh filename="../meshes/LINK_THUMB_TIP_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -691,7 +691,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_INDEX_BASE_R.dae" />
+          <mesh filename="../meshes/LINK_INDEX_BASE_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -705,7 +705,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_INDEX_TIP_R.dae" />
+          <mesh filename="../meshes/LINK_INDEX_TIP_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -719,7 +719,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_MIDDLE_BASE_R.dae" />
+          <mesh filename="../meshes/LINK_MIDDLE_BASE_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -733,7 +733,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_MIDDLE_TIP_R.dae" />
+          <mesh filename="../meshes/LINK_MIDDLE_TIP_R.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -747,7 +747,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_HEAD_PITCH.dae" />
+          <mesh filename="../meshes/LINK_HEAD_PITCH.dae" />
         </geometry>
       </visual>
       <inertial>
@@ -761,7 +761,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="meshes/LINK_HEAD_YAW.dae" />
+          <mesh filename="../meshes/LINK_HEAD_YAW.dae" />
         </geometry>
       </visual>
       <collision>
